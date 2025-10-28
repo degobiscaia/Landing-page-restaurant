@@ -49,6 +49,11 @@
     padding: 10px;
 }
 
+#btn_cta > a:hover{
+    transition: 0.7s;
+    color: black;
+}
+
 .social-media-buttons{
     display: flex;
     justify-content: center;
@@ -57,6 +62,11 @@
 a > i{
     color: #fff;
     font-size: 20px;
+}
+
+a > i:hover{
+    transition: 0.7s;
+    color: black;
 }
 
 .banner{

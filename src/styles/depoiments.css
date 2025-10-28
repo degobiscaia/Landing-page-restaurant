@@ -55,6 +55,11 @@ img-client{
 
 #view_more{
     display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 25px;
 }
 
 @media screen and (max-width: 750px){

@@ -20,48 +20,48 @@ navMenu.addEventListener("click", ()=>{
 });
 
 View.addEventListener("click", ()=>{
-  ViewOpnions.style.display='block';
+  ViewOpnions.style.display='flex';
   View.style.display='none';
 });
 
 ScrollReveal().reveal('.nav-bar', {
   origin: 'top',
   duration: 4000,
-  distance: '20%'
+  distance: '10%'
 });
 
 ScrollReveal().reveal('.cta', {
   origin: 'right',
   duration: 4000,
-  distance: '20%'
+  distance: '10%'
 });
 
 ScrollReveal().reveal('.banner', {
   origin: 'left',
   duration: 3000,
-  distance: '20%'
+  distance: '10%'
 });
 
 ScrollReveal().reveal('#catalog-dishes', {
   origin: 'right',
   duration: 3000,
-  distance: '20%'
+  distance: '10%'
 });
 
 ScrollReveal().reveal('#chef', {
   origin: 'left',
   duration: 2000,
-  distance: '20%'
+  distance: '10%'
 });
 
 ScrollReveal().reveal('#cta-about', {
   origin: 'right',
   duration: 2000,
-  distance: '20%'
+  distance: '10%'
 });
 
 ScrollReveal().reveal('.clients-reviews', {
   origin: 'right',
   duration: 2000,
-  distance: '20%'
+  distance: '10%'
 });
