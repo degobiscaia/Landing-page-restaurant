@@ -102,7 +102,17 @@ button > a:hover{
     color: black;
 }
 
-@media screen and (max-width: 1170px){
+@media screen and (max-width:1400px){
+    .box-dishe{
+        width: calc(33.3% - 20px);
+    }
+    .banner-dishe > img{
+    height: 25vh;
+    width: 25vh;
+}
+}
+
+@media screen and (max-width: 1200px){
     #catalog-dishes{
         display: flex;
         flex-wrap: wrap;
@@ -110,7 +120,7 @@ button > a:hover{
     }
 
     .box-dishe{
-        width: calc(50% - 12px);
+        width: calc(50% - 20px);
     }
 }
 
